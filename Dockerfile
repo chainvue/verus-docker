@@ -17,7 +17,7 @@
 # defence in depth. Both must pass or the build fails.
 # =============================================================================
 
-ARG VERUS_VERSION=v1.2.17-6
+ARG VERUS_VERSION=v1.3.0
 # The base is pinned by digest, not just by tag. A tag is mutable, so two builds
 # a day apart could otherwise produce different bytes with no record of why. The
 # tag stays for readability; the digest is what is actually resolved.
@@ -39,8 +39,8 @@ ARG TARGETARCH
 
 # SHA-256 of the outer .tgz release asset, per architecture.
 # Update both together; scripts/bump-upstream.sh recomputes them.
-ARG VERUS_SHA256_AMD64=3585901f6d0ef8dd4efa0902aabb98e2be51b96cdab4b02db7aecb71855f7562
-ARG VERUS_SHA256_ARM64=7ad3901348cd0e29a447ae9ecd969369f006ea17e2373ac89bbd3a43a0ad75f9
+ARG VERUS_SHA256_AMD64=d701089cb0751ef502075fb88deb396769e44be42d39838fba17bc1f715dfff3
+ARG VERUS_SHA256_ARM64=28061fd4bc1f8222b422328988f44e1f69d8a929dd2e131f66767c3f8c7b6521
 
 ARG VERUS_SIGNER="Verus Coin Foundation Releases@"
 
